@@ -21,7 +21,6 @@ redirect_from:
 
 <p>His research interests include <strong>foundation models</strong>, <strong>multimodal intelligence</strong>, and <strong>agentic systems</strong> for engineering, scientific, and physical-world applications.</p>
 
-<p><em>He is also a co-founder and Chief Scientist at <a href="https://hexafuture.ai/">HexaFuture</a>. His team is looking for collaborators and interns. Please feel free to reach out.</em></p>
 
 # 🔥 News
 
